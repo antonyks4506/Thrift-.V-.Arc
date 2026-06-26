@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thrift.V.Arc - Affordable Fashion & Footwear</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: #f9f9f9; color: #333; }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+        header { background-color: #ff6f61; padding: 20px 0; color: white; text-align: center; }
+        header h1 { font-size: 2em; }
+        nav { margin-top: 10px; }
+       nav a{
+color:#c9a227;
+text-decoration:none;
+margin:0 20px;
+font-weight:800;
+font-size:1.2em;
+letter-spacing:2px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#fff;
+border-bottom:2px solid #c9a227;
+padding-bottom:4px;
+}
+
+
+.hero { background: url('hero-image.jpg') center/cover no-repeat; height: 400px; display: flex; flex-direction: column; justify-
+
+
+
+content: center; align-items: center; color: white; text-align: center; }
+        .hero h2 { font-size: 2em; margin-bottom: 15px; background-color: rgba(0,0,0,0.5); padding: 10px; border-radius: 5px; }
+        .hero button { padding: 10px 25px; background-color: #fff; color: #ff6f61; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; }
+        section { padding: 50px 10%; }
+        h2.section-title { text-align: center; margin-bottom: 30px; font-size: 1.8em; color: #ff6f61; }
+        .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 25px; }
+        .product { background-color: white; padding: 15px; border-radius: 10px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .product h3 { margin: 10px 0; font-size: 1.1em; }
+        .product p { color: #ff6f61; font-weight: bold; }
+        .about, .contact { text-align: center; }
+        .contact form { max-width: 500px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px; }
+        .contact input, .contact textarea { padding: 10px; border: 1px solid #ccc; border-radius: 5px; width: 100%; }
+        .contact button { padding: 10px; border: none; background-color: #ff6f61; color: white; font-weight: bold; border-radius: 5px; cursor: pointer; }
+        footer { background-color: #333; color: white; text-align: center; padding: 20px 0; margin-top: 50px; }
+        footer a { color: #ff6f61; margin: 0 10px; }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+    <div style="display: flex; align-items: center; justify-content: center; gap: 15px;">
+        <!-- Logo Image -->
+        <img src="logo.png" alt="Thrift.V.Arc Logo" style="height:50px; width:auto;">
+
+        <h1>Thrift.V.Arc</h1>
+        <nav>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h2>Affordable Fashion & Footwear – Up to 40% Off!</h2>
+        <button onclick="window.location.href='#shop'">Shop Now</button>
+    </div>
+
+    <!-- Shop Section -->
+<section id="shop">
+    <h2 class="section-title">Our Products</h2>
+    <div class="products">
+        <!-- Hats -->
+<div class="product">
+    <img src="hat1.jpg" alt="Stylish Hat">
+    <h3>Stylish Hat</h3>
+    <p>₹850 <span style="text-decoration: line-through; color: #999;">₹1,450</span></p>
+</div>
+
+<!-- Handbags (Women) -->
+<div class="product">
+    <img src="handbag1.jpg" alt="Elegant Handbag">
+    <h3>Elegant Handbag</h3>
+    <p>₹1,650 <span style="text-decoration: line-through; color: #999;">₹2,900</span></p>
+</div>
+
+<!-- Backpacks (Men) -->
+<div class="product">
+    <img src="backpack1.jpg" alt="Men's Backpack">
+    <h3>Men's Backpack</h3>
+    <p>₹1,950 <span style="text-decoration: line-through; color: #999;">₹3,350</span></p>
+</div>
+
+<!-- Glasses -->
+<div class="product">
+    <img src="glasses1.jpg" alt="Trendy Glasses">
+    <h3>Trendy Glasses</h3>
+    <p>₹750 <span style="text-decoration: line-through; color: #999;">₹1,300</span></p>
+</div>
+
+        <!-- Fashion Items -->
+        <div class="product">
+            <img src="fashion1.jpg" alt="Fashion Item 1">
+            <h3>Trendy Jacket</h3>
+            <p>₹1,925 <span style="text-decoration: line-through; color: #999;">₹3,320</span></p>
+        </div>
+
+        <!-- Footwear Items -->
+        <div class="product">
+            <img src="footwear1.jpg" alt="Footwear Item 1">
+            <h3>Casual Sneakers</h3>
+            <p>₹2,410 <span style="text-decoration: line-through; color: #999;">₹4,150</span></p>
+        </div>
+        <div class="product">
+            <img src="footwear2.jpg" alt="Footwear Item 2">
+            <h3>Leather Boots</h3>
+            <p>₹3,370 <span style="text-decoration: line-through; color: #999;">₹5,810</span></p>
+        </div>
+        <div class="product">
+            <img src="footwear3.jpg" alt="Footwear Item 3">
+            <h3>Flip Flops</h3>
+            <p>₹960 <span style="text-decoration: line-through; color: #999;">₹1,660</span></p>
+        </div>
+       <!-- Women's Footwear -->
+<div class="product">
+    <img src="womens-shoes1.jpg" alt="Elegant Flats">
+    <h3>Party wear Heels(Women)</h3>
+    <p>₹1,450 <span style="text-decoration: line-through; color: #999;">₹2,500</span></p>
+</div>
+
+        <!-- Costume Items -->
+       
+        <div class="product">
+            <img src="fashion2.jpg" alt="Fashion Item 2">
+            <h3>Casual Shirt(Men)</h3>
+            <p>₹1,445 <span style="text-decoration: line-through; color: #999;">₹2,490</span></p>
+        </div>
+        <div class="product">
+            <img src="fashion3.jpg" alt="Fashion Item 3">
+            <h3>Denim Jeans(Men)</h3>
+            <p>₹1,685 <span style="text-decoration: line-through; color: #999;">₹2,905</span></p>
+        </div>
+         <div class="product">
+            <img src="costume1.jpg" alt="Costume Item 1">
+            <h3>Party Wear(Men)</h3>
+            <p>₹1,685 <span style="text-decoration: line-through; color: #999;">₹2,905</span></p>
+        </div>
+        <div class="product">
+            <img src="costume2.jpg" alt="Costume Item 2">
+            <h3>Casual Wear(Women)</h3>
+            <p>₹1,925 <span style="text-decoration: line-through; color: #999;">₹3,320</span></p>
+        </div>
+        <div class="product">
+            <img src="costume3.jpg" alt="Costume Item 3">
+            <h3>Party Wear(Women)</h3>
+            <p>₹1,445 <span style="text-decoration: line-through; color: #999;">₹2,490</span></p>
+        </div>
+
+    </div>
+</section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Us</h2>
+        <p>At Thrift.V.Arc, we believe fashion should be affordable, sustainable, and fun! Explore a curated collection of fashion, costumes, and footwear – all at amazing discounts.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Thrift.V.Arc | Follow us:
+            <a href="#">Instagram</a> |
+            <a href="#">Facebook</a> |
+            <a href="#">TikTok</a>
+        </p>
+    </footer>
+
+</body>
+</html>
+
+
+
